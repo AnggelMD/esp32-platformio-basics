@@ -97,3 +97,23 @@ The current project uses the default built-in LED fallback:
 ## Project Status
 
 Initial ESP32 Blink and Serial test completed successfully.
+
+## TFT Display Test
+
+A basic TFT display test was added using the `TFT_eSPI` library.
+
+The test verifies:
+
+- SPI communication with the TFT display.
+- Custom TFT_eSPI configuration through `include/tft_setup.h`.
+- Display initialization using the ILI9488 driver.
+- Basic drawing functions: text, rectangle, and diagonal lines.
+
+The display successfully shows:
+
+- A green border.
+- White and green text.
+- A red diagonal line.
+- A blue diagonal line.
+
+This confirms that the display driver, SPI pins, chip select, data/command, and reset pins are working correctly.
